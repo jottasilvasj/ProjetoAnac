@@ -13,11 +13,11 @@ df.rename( columns={  'Classificacao_da_Ocorrência' : 'Classificacao_da_Ocorren
 
 # %%
 # Parâmetros de conexão
-dbname   = 'python'
-user     = 'postgres'
-password = '267117'
-host     = 'localhost'
-port     = '5432' 
+dbname   = ''
+user     = ''
+password = ''
+host     = ''
+port     = '' 
 
 conexao = psycopg2.connect(dbname=dbname,user=user,password=password,host=host,port=port)
 cursor = conexao.cursor()
